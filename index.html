@@ -652,6 +652,19 @@
       display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 8px;
     }
     @media (min-width: 540px) { .nm-macro-grid { grid-template-columns: repeat(5, 1fr); } }
+    @media (max-width: 539px) {
+      .nm-sticky { padding: 8px 12px; }
+      .nm-macro-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin-top: 6px; }
+      .nm-pill { padding: 4px 3px; gap: 1px; border-width: 1px; }
+      .nm-pill-k { font-size: 8px; justify-content: center; gap: 2px; }
+      .nm-pill-tag { display: none; }
+      .nm-pill-v { font-size: 11px; text-align: center; line-height: 1.15; }
+      .nm-pill-d { font-size: 8.5px; text-align: center; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .dev-banner { margin-top: 6px; padding: 6px 8px; font-size: 11px; }
+      .dev-banner-title { margin-bottom: 2px; gap: 4px; }
+      .dev-banner ul { margin: 2px 0 0; padding-left: 14px; }
+      .dev-banner li { margin: 1px 0; }
+    }
     .nm-pill {
       padding: 8px 9px; border-radius: var(--radius-xs);
       border: 1.5px solid var(--border); background: var(--surface-2);
